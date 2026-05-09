@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>🧠 Memory Match · Card Pair Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════
+     MAIN GAME WRAPPER
+═══════════════════════════════ -->
+<div class="game-wrapper">
+
+    <!-- Title -->
+    <h1>🧩 MEMORY MATCH</h1>
+    <div class="sub">match the pairs · test your brain</div>
+
+    <!-- Difficulty Selector (NEW) -->
+    <div class="difficulty-bar">
+        <button class="diff-btn active" data-diff="easy">😊 Easy</button>
+        <button class="diff-btn"        data-diff="medium">🔥 Medium</button>
+        <button class="diff-btn"        data-diff="hard">💀 Hard</button>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats">
+        <div class="stat-card">
+            <span class="stat-label">🎯 MOVES</span>
+            <span class="stat-value" id="moveCounter">0</span>
+        </div>
+
+        <div class="stat-card">
+            <span class="stat-label">✅ MATCHES</span>
+            <span class="stat-value" id="matchCounter">0</span>
+        </div>
+
+        <!-- Timer (NEW) -->
+        <div class="stat-card">
+            <span class="stat-label">⏱ TIME</span>
+            <span class="stat-value timer-display" id="timerDisplay">00:00</span>
+        </div>
+
+        <button class="restart-btn" id="restartGameBtn">🔄 NEW GAME</button>
+    </div>
+
+    <!-- Card Grid -->
+    <div class="memory-grid" id="cardGrid"></div>
+
+    <!-- Message Area -->
+    <div class="message-area" id="gameMessage">✨ flip two cards to find matching pairs ✨</div>
+
+</div>
+
+<!-- ══════════════════════════════
+     WIN OVERLAY (NEW)
+═══════════════════════════════ -->
+<div class="win-overlay" id="winOverlay">
+    <div class="win-box">
+        <div class="win-title">🎉 YOU WIN!</div>
+        <div class="win-stats">
+            🎯 Moves: <strong id="winMoves">0</strong><br>
+            ⏱ Time: <strong id="winTime">00:00</strong>
+        </div>
+        <button class="win-btn" id="winPlayAgain">🔄 Play Again</button>
+    </div>
+</div>
+
+<!-- Script -->
+<script src="game.js"></script>
+
+</body>
+</html>
